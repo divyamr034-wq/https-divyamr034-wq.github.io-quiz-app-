@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz App </title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <h1>Quiz App</h1>
+
+  <!-- Level Buttons -->
+  <div class="levels">
+    <button id="level1Btn">Easy Level</button>
+    <button id="level2Btn">Medium Level</button>
+    <button id="level3Btn">Difficult Level</button>
+  </div>
+  
+
+
+  <!-- Quiz Container -->
+  <div id="quizContainer" class="hidden">
+    <h2 id="quizTitle"></h2>
+    <div id="questionContainer"></div>
+    <p id="scoreDisplay"></p>
+    <span id="timer">Time left : 30s</span>
+
+    <button id="nextBtn" class="hidden">Next Question</button>
+    <button id="backBtn">Back to Levels</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
